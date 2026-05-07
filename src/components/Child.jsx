@@ -2,15 +2,19 @@ import React from 'react'
 import './Child.css'
 const Child = (props) => {
   return (
-    
+    <div>
+      <div className='searchbar'>
+        <input type="text" placeholder='Search for pizza' className='search'/>
+      </div>
     <div className = "main">
-     <div className = "card">
+      
+     <div>
       <img src ={props.pizza1} alt =""/>
       <h3>{props.title1}</h3>
 
       <h4>{props.price1}/-</h4>
       
-      <button className = "button">Order Now</button>
+      <button className = "button">Add to Cart</button>
       </div>
      <div>
       <img src ={props.pizza2} alt =""/>
@@ -18,7 +22,7 @@ const Child = (props) => {
       
       <h4>{props.price2}/-</h4>
       
-      <button className="button">Order Now</button>
+      <button className="button">Add to Cart</button>
      </div>
     <div>
        <img src = {props.pizza3} alt =""/>
@@ -26,11 +30,28 @@ const Child = (props) => {
       
       <h4>{props.price3}/-</h4>
       
-      <button className="button">Order Now</button>
+      <button className="button">Add to Cart</button>
      </div>
-     
+     <div>
+        <img src = {props.pizza4} alt =""/>
+        <h3>{props.title4}</h3>
+        <h4>{props.price4}/-</h4>
+        <button className="button">Add to Cart</button>
+     </div>
+     <div>
+        <img src = {props.pizza5} alt =""/>
+        <h3>{props.title5}</h3>
+        <h4>{props.price5}/-</h4>
+        <button className="button">Add to Cart</button>
+     </div>
+     <div>
+        <img src = {props.pizza6} alt =""/>
+        <h3>{props.title6}</h3>
+        <h4>{props.price6}/-</h4>
+        <button className="button">Add to Cart</button>
+     </div>
     </div>
-    
+    </div>
   )
 }
 
